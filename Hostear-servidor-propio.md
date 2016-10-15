@@ -23,9 +23,13 @@ Tenemos el servidor de Argentum Online con la configuración:
 > 
 > puerto: 7666
 
-Entonces, corremos websockify para que traduzca el trafico del puerto 443 al 7666 (es decir, el de nuestro servidor), con el siguiente comando:
+Entonces, corremos websockify para que traduzca el trafico del puerto 443 al 7666 (es decir, desde el del cliente hacia el de nuestro servidor).
 
-> $ websockify 443:7666
+En linux es posible ejecutarlo con el siguiente comando (estando dentro de la carpeta descargada de websockify):
+
+> $ sudo ./run localhost:443 localhost:7666
+
+En windows tambien es posible, ver documentacion de websockify.
 
 Por lo tanto, desde el cliente web nos tendremos que conectar al puerto 443, para esto modificamos el config.json:
 
