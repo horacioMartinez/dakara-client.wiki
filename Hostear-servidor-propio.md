@@ -27,7 +27,7 @@ Entonces, corremos websockify para que traduzca el trafico del puerto 443 al 766
 
 En linux es posible ejecutarlo con el siguiente comando (estando dentro de la carpeta descargada de websockify):
 
-> $ sudo ./run localhost:443 localhost:7666
+> $ sudo ./run 443 :7666
 
 En windows tambien es posible, ver documentacion de websockify.
 
